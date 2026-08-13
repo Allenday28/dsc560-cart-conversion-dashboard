@@ -1,0 +1,13 @@
+# Excel / Office lock and temp files
+~$*
+*.tmp
+.~lock.*#
+
+# macOS
+.DS_Store
+.AppleDouble
+._*
+
+# Windows
+Thumbs.db
+desktop.ini
